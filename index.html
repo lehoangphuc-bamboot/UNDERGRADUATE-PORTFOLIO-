@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lê Hoàng Phúc — Kĩ sư Nông học | Portfolio</title>
+  <meta name="description" content="Portfolio của Lê Hoàng Phúc — Kĩ sư Nông học, Đại học Nông Lâm TP.HCM. Nghiên cứu cây dược liệu, khởi nghiệp nông nghiệp, giải thưởng và kinh nghiệm." />
+  <meta name="theme-color" content="#0d3b2a" />
+  <meta property="og:title" content="Lê Hoàng Phúc — Kĩ sư Nông học | Portfolio" />
+  <meta property="og:description" content="Nghiên cứu cây dược liệu · Khởi nghiệp nông nghiệp · 10+ giải thưởng NCKH & khởi nghiệp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/full/nsc.webp" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lora:ital,wght@1,500&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="images/full/nsc.webp" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link" data-i18n="skip">Bỏ qua đến nội dung chính</a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Lê Hoàng Phúc">
+        <span class="brand-mark">LHP</span>
+        <span class="brand-name">Lê Hoàng Phúc</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Điều hướng chính">
+        <a href="#about" data-i18n="nav.about">Giới thiệu</a>
+        <a href="#projects" data-i18n="nav.projects">Dự án</a>
+        <a href="#awards" data-i18n="nav.awards">Giải thưởng</a>
+        <a href="#skills" data-i18n="nav.skills">Kĩ năng</a>
+        <a href="#education" data-i18n="nav.education">Học vấn</a>
+        <a href="#experience" data-i18n="nav.experience">Kinh nghiệm</a>
+        <a href="#testimonials" data-i18n="nav.testimonials">Đánh giá</a>
+        <a href="#activities" data-i18n="nav.activities">Hoạt động</a>
+        <a href="#contact" class="nav-cta" data-i18n="nav.contact">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="vi" aria-pressed="true">VI</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="eyebrow" id="hero-eyebrow"></p>
+          <h1 class="hero-title">
+            <span class="hero-hello" data-i18n="hero.hello">Xin chào, tôi là</span>
+            <span class="hero-name" id="hero-name"></span>
+          </h1>
+          <p class="hero-headline" id="hero-headline"></p>
+          <div class="hero-mottos" id="hero-mottos"></div>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero.cta1">Xem dự án nổi bật</a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta2">Liên hệ với tôi</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <img id="hero-portrait" alt="Lê Hoàng Phúc" fetchpriority="high" />
+          </div>
+          <div class="float-badge float-badge--a"><span>🏆</span><b data-i18n="hero.badge1">Giải Nhất KNNN 2024</b></div>
+          <div class="float-badge float-badge--b"><span>📄</span><b data-i18n="hero.badge2">Bài báo khoa học năm 3</b></div>
+        </div>
+      </div>
+      <div class="container">
+        <ul class="stats reveal" id="hero-stats"></ul>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-photo reveal">
+          <img id="about-photo" alt="" loading="lazy" />
+        </div>
+        <div class="about-text reveal">
+          <p class="section-kicker" data-i18n="about.kicker">Về tôi</p>
+          <h2 class="section-title" data-i18n="about.title">Từ cây dược liệu đến giải pháp cho sức khỏe cộng đồng</h2>
+          <blockquote class="about-story" id="about-story"></blockquote>
+          <div class="about-values" id="about-values"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker" data-i18n="projects.kicker">Dự án nổi bật</p>
+          <h2 class="section-title" data-i18n="projects.title">Nghiên cứu khoa học & Khởi nghiệp</h2>
+          <p class="section-lead" data-i18n="projects.lead">Mỗi dự án đều bắt đầu từ một vấn đề thật trong nông nghiệp và kết thúc bằng số liệu, sản phẩm hoặc giải thưởng cụ thể.</p>
+        </header>
+        <div class="filter-tabs reveal" role="tablist" id="project-filter">
+          <button role="tab" type="button" data-filter="all" aria-selected="true" data-i18n="projects.all">Tất cả</button>
+          <button role="tab" type="button" data-filter="research" aria-selected="false" data-i18n="projects.research">Nghiên cứu khoa học</button>
+          <button role="tab" type="button" data-filter="startup" aria-selected="false" data-i18n="projects.startup">Khởi nghiệp</button>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===== AWARDS ===== -->
+    <section class="section" id="awards">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker" data-i18n="awards.kicker">Giải thưởng & Vinh danh</p>
+          <h2 class="section-title" data-i18n="awards.title">Ghi nhận qua từng năm</h2>
+        </header>
+        <div class="award-years" id="award-list"></div>
+        <h3 class="sub-title reveal" data-i18n="awards.moments">Khoảnh khắc vinh danh</h3>
+        <div class="photo-strip" id="honor-strip"></div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker" data-i18n="skills.kicker">Kĩ năng</p>
+          <h2 class="section-title" data-i18n="skills.title">Chuyên môn vững, kĩ năng mềm đa dạng</h2>
+        </header>
+        <div class="skills-layout">
+          <div class="card skill-expertise reveal">
+            <h3 class="card-title"><span>🌱</span><span data-i18n="skills.expertise">Chuyên môn — Kĩ sư cây trồng</span></h3>
+            <ul class="chip-list" id="skill-expertise"></ul>
+            <h3 class="card-title card-title--mt"><span>🛠️</span><span data-i18n="skills.tools">Công cụ</span></h3>
+            <ul class="tool-list" id="skill-tools"></ul>
+          </div>
+          <div class="soft-grid" id="skill-soft"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section class="section" id="education">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker" data-i18n="edu.kicker">Học vấn</p>
+          <h2 class="section-title" data-i18n="edu.title">Học vấn, học bổng & chứng chỉ</h2>
+        </header>
+        <div class="edu-grid">
+          <div class="card edu-main reveal" id="edu-main"></div>
+          <div class="card reveal">
+            <h3 class="card-title"><span>🎓</span><span data-i18n="edu.scholarships">Học bổng doanh nghiệp & trong trường</span></h3>
+            <div class="thumb-grid" id="edu-scholarships"></div>
+          </div>
+          <div class="card edu-certs reveal">
+            <h3 class="card-title"><span>📜</span><span data-i18n="edu.certificates">Chứng chỉ</span></h3>
+            <div class="thumb-grid thumb-grid--wide" id="edu-certificates"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker" data-i18n="exp.kicker">Kinh nghiệm</p>
+          <h2 class="section-title" data-i18n="exp.title">Làm việc & hoạt động ngoại khóa</h2>
+        </header>
+        <div class="exp-grid">
+          <div class="reveal">
+            <h3 class="col-title"><span>💼</span><span data-i18n="exp.work">Kinh nghiệm làm việc</span></h3>
+            <ol class="timeline" id="exp-work"></ol>
+            <p class="note" id="exp-note"></p>
+          </div>
+          <div class="reveal">
+            <h3 class="col-title"><span>🤝</span><span data-i18n="exp.extra">Ngoại khóa</span></h3>
+            <ol class="timeline" id="exp-extra"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker" data-i18n="testi.kicker">Đánh giá</p>
+          <h2 class="section-title" data-i18n="testi.title">Mọi người nói gì về tôi</h2>
+        </header>
+        <div class="testi-grid" id="testi-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===== ACTIVITIES ===== -->
+    <section class="section section--alt" id="activities">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker" data-i18n="act.kicker">Hoạt động khác</p>
+          <h2 class="section-title" data-i18n="act.title">Thiện nguyện & cộng đồng</h2>
+        </header>
+        <div class="activity-grid" id="activity-grid"></div>
+        <div class="link-row reveal" id="activity-links"></div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+      <div class="container contact-inner reveal">
+        <div>
+          <p class="section-kicker section-kicker--light" data-i18n="contact.kicker">Liên hệ</p>
+          <h2 class="contact-title" data-i18n="contact.title">Cùng tạo ra giá trị từ nông nghiệp</h2>
+          <p class="contact-lead" data-i18n="contact.lead">Tôi luôn sẵn sàng cho các cơ hội nghiên cứu, thực tập và hợp tác phát triển sản phẩm từ cây dược liệu.</p>
+        </div>
+        <div class="contact-list" id="contact-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Lê Hoàng Phúc</span>
+      <a href="#hero" data-i18n="footer.top">Lên đầu trang ↑</a>
+    </div>
+  </footer>
+
+  <!-- ===== PROJECT MODAL ===== -->
+  <dialog class="modal" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal-inner" id="modal-body"></div>
+  </dialog>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh" hidden>
+    <button class="lb-btn lb-close" type="button" data-lb="close" aria-label="Đóng">✕</button>
+    <button class="lb-btn lb-prev" type="button" data-lb="prev" aria-label="Ảnh trước">‹</button>
+    <figure class="lb-figure">
+      <img id="lb-img" alt="" />
+      <figcaption><span id="lb-caption"></span><span class="lb-count" id="lb-count"></span></figcaption>
+    </figure>
+    <button class="lb-btn lb-next" type="button" data-lb="next" aria-label="Ảnh sau">›</button>
+  </div>
+
+  <script src="js/content.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
